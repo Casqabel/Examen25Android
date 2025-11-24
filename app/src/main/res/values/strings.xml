@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Examen</string>
+    <string name="boton1">Lista</string>
+    <string name="boton2">Dado</string>
+    <string name="title_activity_list">List</string>
+    <string name="title_activity_dice">Dice</string>
+    <string name="nombre">"Nombre: "</string>
+    <string name="nota">"Nota: "</string>
+    <string name="title_activity_unicorn">UnicornActivity</string>
+    <string name="unicorn_text_1">pintando</string>
+    <string name="unicorn_text_2">pirata</string>
+    <string name="unicorn_text_3">malote</string>
+    <string name="unicorn_text_4">muffin</string>
+</resources>
