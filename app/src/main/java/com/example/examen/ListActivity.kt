@@ -1,6 +1,6 @@
 package com.example.examen
 
-import android.content.Intent
+
 import android.os.Bundle
 import android.util.Log
 import androidx.activity.ComponentActivity
@@ -24,7 +24,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshots.SnapshotStateList
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.autofill.AutofillType
+
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.KeyboardType
@@ -32,7 +32,7 @@ import com.example.examen.MainActivity.Companion.MEDIA_NAME
 import com.example.examen.model.AlumnoModel
 import com.example.examen.model.DataManager
 import com.example.examen.ui.theme.ExamenTheme
-import kotlin.text.insert
+
 
 class ListActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
